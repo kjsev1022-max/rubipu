@@ -1,0 +1,467 @@
+{
+  "updated": "2026-12-21",
+  "currency": "USD",
+  "store": "https://rubipu.gumroad.com",
+  "note": "To add a new product, append one object to the products array below. filters can contain any of: free, kids, piano, jazz, posters, guitar.",
+  "products": [
+    {
+      "id": "free-twinkle",
+      "gumroadId": "mosrw",
+      "filters": ["free", "kids"],
+      "free": true,
+      "fit": "contain",
+      "price": 0,
+      "priceLabel": "$0",
+      "pages": 1,
+      "level": "Lv.1–2",
+      "title": "FREE Rainbow Piano Sample — Twinkle, Twinkle, Little Star",
+      "image": "assets/products/free_twinkle.jpg",
+      "url": "https://rubipu.gumroad.com/l/free-twinkle-rainbow-piano-sample",
+      "age": {
+        "en": "Ages 3–8",
+        "ko": "3–8세",
+        "es": "3–8 años",
+        "ja": "3–8歳",
+        "zh": "3–8岁"
+      },
+      "genre": {
+        "en": "Kids · Rainbow Piano",
+        "ko": "유아 · 무지개 피아노",
+        "es": "Niños · Piano arcoíris",
+        "ja": "キッズ・レインボーピアノ",
+        "zh": "儿童 · 彩虹钢琴"
+      },
+      "desc": {
+        "en": "A free 1-page printable: match the rainbow keys (C=red, D=orange, E=yellow…) and play the first 8 bars of Twinkle, Twinkle, Little Star with big colour-coded notes.",
+        "ko": "무료 1쪽 프린터블 샘플: 무지개 건반(C·도=빨강, D·레=주황, E·미=노랑…)과 큰 색깔 음표로 〈반짝반짝 작은 별〉 첫 8마디를 바로 연주해 보세요.",
+        "es": "Una página imprimible gratis: une las teclas del arcoíris (C=rojo, D=naranja, E=amarillo…) y toca los primeros 8 compases de «Twinkle, Twinkle, Little Star» con notas grandes de colores.",
+        "ja": "無料の1ページ印刷教材。虹色の鍵盤（ド＝赤、レ＝オレンジ、ミ＝黄…）と大きな色つき音符で「きらきら星」の最初の8小節を弾けます。",
+        "zh": "免费1页可打印教材：对照彩虹琴键（C=红、D=橙、E=黄…），用大号彩色音符弹奏《小星星》的前8小节。"
+      },
+      "alt": {
+        "en": "Rubipu free Rainbow Piano sample cover — Twinkle, Twinkle, Little Star",
+        "ko": "루비푸 무료 무지개 피아노 샘플 표지 — 반짝반짝 작은 별",
+        "es": "Portada de la muestra gratis de Piano arcoíris de Rubipu — Twinkle, Twinkle, Little Star",
+        "ja": "Rubipu無料レインボーピアノサンプル表紙 — きらきら星",
+        "zh": "Rubipu 免费彩虹钢琴样本封面 — 小星星"
+      }
+    },
+    {
+      "id": "free-jazz",
+      "gumroadId": "doqtip",
+      "filters": ["free", "jazz"],
+      "free": true,
+      "fit": "contain",
+      "price": 0,
+      "priceLabel": "$0",
+      "pages": 1,
+      "level": "Lv.22–25",
+      "title": "FREE Jazz II–V–I in C Sample — Shell Voicings 1–7 & 1–3",
+      "image": "assets/products/free_jazz.jpg",
+      "url": "https://rubipu.gumroad.com/l/free-jazz-ii-v-i-sample",
+      "age": {
+        "en": "Teens & Adults",
+        "ko": "청소년·성인",
+        "es": "Jóvenes y adultos",
+        "ja": "中高生・大人",
+        "zh": "青少年与成人"
+      },
+      "genre": {
+        "en": "Jazz · II–V–I",
+        "ko": "재즈 · ii–V–I",
+        "es": "Jazz · II–V–I",
+        "ja": "ジャズ・II–V–I",
+        "zh": "爵士 · II–V–I"
+      },
+      "desc": {
+        "en": "A free 1-page jazz piano sheet: see plain C–F–G–C vs Cmaj7–Dm7–G7–Cmaj7 at a glance and play the II–V–I shell voicings (1–7 and 1–3).",
+        "ko": "무료 1쪽 재즈 피아노 샘플: 평범한 C–F–G–C와 Cmaj7–Dm7–G7–Cmaj7을 한눈에 비교하고, 1–7 · 1–3 셸 보이싱으로 ii–V–I를 쳐 보세요.",
+        "es": "Una hoja gratis de piano jazz: compara C–F–G–C con Cmaj7–Dm7–G7–Cmaj7 de un vistazo y toca las voces de shell del II–V–I (1–7 y 1–3).",
+        "ja": "無料の1ページ・ジャズピアノ教材。C–F–G–CとCmaj7–Dm7–G7–Cmaj7を見比べながら、II–V–Iのシェルボイシング（1–7・1–3）を弾けます。",
+        "zh": "免费1页爵士钢琴教材：一眼看清 C–F–G–C 与 Cmaj7–Dm7–G7–Cmaj7 的区别，并用 1–7、1–3 壳式和弦弹奏 II–V–I。"
+      },
+      "alt": {
+        "en": "Rubipu free Jazz II–V–I in C sample cover — shell voicings 1–7 and 1–3",
+        "ko": "루비푸 무료 재즈 II–V–I in C 샘플 표지 — 셸 보이싱 1–7·1–3",
+        "es": "Portada de la muestra gratis de Jazz II–V–I en Do de Rubipu",
+        "ja": "Rubipu無料ジャズII–V–Iサンプル表紙",
+        "zh": "Rubipu 免费爵士 II–V–I 样本封面"
+      }
+    },
+    {
+      "id": "free-guitar",
+      "gumroadId": "eosft",
+      "filters": ["free", "guitar"],
+      "free": true,
+      "price": 0,
+      "priceLabel": "$0",
+      "pages": 1,
+      "level": "Lv.1–5",
+      "title": "FREE Guitar 4 Magic Chords Cheat Sheet (G–D–Em–C)",
+      "image": "assets/products/guitar_4chords.jpg",
+      "url": "https://rubipu.gumroad.com/l/guitar-4-magic-chords-cheat-sheet",
+      "age": {
+        "en": "Ages 10–100",
+        "ko": "10–100세",
+        "es": "10–100 años",
+        "ja": "10–100歳",
+        "zh": "10–100岁"
+      },
+      "genre": {
+        "en": "Guitar · 4 Magic Chords",
+        "ko": "기타 · 4 매직 코드",
+        "es": "Guitarra · 4 acordes mágicos",
+        "ja": "ギター・4マジックコード",
+        "zh": "吉他 · 4个万能和弦"
+      },
+      "desc": {
+        "en": "A free 1-page guitar chart: G, D, Em and C with finger numbers, the I–V–vi–IV loop and an easy D–D–U–U–D–U strum.",
+        "ko": "무료 1쪽 기타 코드표: G·D·Em·C 코드를 손가락 번호와 함께 익히고, I–V–vi–IV 진행과 쉬운 D–D–U–U–D–U 스트럼을 연습하세요.",
+        "es": "Una hoja gratis de guitarra: G, D, Em y C con números de dedos, el bucle I–V–vi–IV y un rasgueo fácil D–D–U–U–D–U.",
+        "ja": "無料の1ページ・ギターコード表。G・D・Em・Cを指番号つきで覚えて、I–V–vi–IV進行とやさしいD–D–U–U–D–Uストロークを練習できます。",
+        "zh": "免费1页吉他和弦表：G、D、Em、C 配手指编号，附 I–V–vi–IV 进行和简单的 D–D–U–U–D–U 扫弦。"
+      },
+      "alt": {
+        "en": "Rubipu free Guitar 4 Magic Chords cheat sheet — G, D, Em, C",
+        "ko": "루비푸 무료 기타 4 매직 코드 치트시트 — G·D·Em·C",
+        "es": "Hoja gratis de Guitarra 4 acordes mágicos de Rubipu — G, D, Em, C",
+        "ja": "Rubipu無料ギター4マジックコード表",
+        "zh": "Rubipu 免费吉他4个万能和弦速查表"
+      }
+    },
+    {
+      "id": "free-ukulele",
+      "gumroadId": "kgfwra",
+      "filters": ["free", "guitar"],
+      "free": true,
+      "price": 0,
+      "priceLabel": "$0",
+      "pages": 1,
+      "level": "Lv.1–5",
+      "title": "FREE Ukulele 4 Magic Chords Cheat Sheet (C–G–Am–F)",
+      "image": "assets/products/ukulele_4chords.jpg",
+      "url": "https://rubipu.gumroad.com/l/ukulele-4-magic-chords-cheat-sheet",
+      "age": {
+        "en": "Ages 6–100",
+        "ko": "6–100세",
+        "es": "6–100 años",
+        "ja": "6–100歳",
+        "zh": "6–100岁"
+      },
+      "genre": {
+        "en": "Ukulele · 4 Magic Chords",
+        "ko": "우쿨렐레 · 4 매직 코드",
+        "es": "Ukelele · 4 acordes mágicos",
+        "ja": "ウクレレ・4マジックコード",
+        "zh": "尤克里里 · 4个万能和弦"
+      },
+      "desc": {
+        "en": "A free 1-page ukulele chart: C, G, Am and F with finger numbers, the I–V–vi–IV loop and an easy strum.",
+        "ko": "무료 1쪽 우쿨렐레 코드표: C·G·Am·F 코드와 손가락 번호, I–V–vi–IV 진행, 쉬운 스트럼을 한 장에 담았어요.",
+        "es": "Una hoja gratis de ukelele: C, G, Am y F con números de dedos, el bucle I–V–vi–IV y un rasgueo fácil.",
+        "ja": "無料の1ページ・ウクレレコード表。C・G・Am・Fを指番号つきで覚えて、I–V–vi–IV進行とやさしいストロークを練習できます。",
+        "zh": "免费1页尤克里里和弦表：C、G、Am、F 配手指编号，附 I–V–vi–IV 进行和简单扫弦。"
+      },
+      "alt": {
+        "en": "Rubipu free Ukulele 4 Magic Chords cheat sheet — C, G, Am, F",
+        "ko": "루비푸 무료 우쿨렐레 4 매직 코드 치트시트 — C·G·Am·F",
+        "es": "Hoja gratis de Ukelele 4 acordes mágicos de Rubipu — C, G, Am, F",
+        "ja": "Rubipu無料ウクレレ4マジックコード表",
+        "zh": "Rubipu 免费尤克里里4个万能和弦速查表"
+      }
+    },
+    {
+      "id": "kids-rainbow-vol1",
+      "gumroadId": "xfaci",
+      "filters": ["kids"],
+      "free": false,
+      "price": 3.99,
+      "priceLabel": "$3.99",
+      "pages": 16,
+      "level": "Lv.1–5",
+      "title": "Rubipu Rainbow Piano for Kids — Vol. 1",
+      "image": "assets/products/kids_rainbow_vol1.jpg",
+      "url": "https://rubipu.gumroad.com/l/rainbow-piano-for-kids-vol1",
+      "age": {
+        "en": "Ages 3–8",
+        "ko": "3–8세",
+        "es": "3–8 años",
+        "ja": "3–8歳",
+        "zh": "3–8岁"
+      },
+      "genre": {
+        "en": "Kids · Rainbow Piano",
+        "ko": "유아 · 무지개 피아노",
+        "es": "Niños · Piano arcoíris",
+        "ja": "キッズ・レインボーピアノ",
+        "zh": "儿童 · 彩虹钢琴"
+      },
+      "desc": {
+        "en": "16-page full-colour PDF with 10 public-domain nursery songs. Every note is colour-coded (C=red, D=orange, E=yellow, F=green, G=blue, A=purple) with finger numbers on every note.",
+        "ko": "16쪽 풀컬러 PDF에 퍼블릭 도메인 동요 10곡 수록. 모든 음표를 무지개 색으로 구분(C=빨강, D=주황, E=노랑, F=초록, G=파랑, A=보라)하고 손가락 번호도 달았어요.",
+        "es": "PDF a todo color de 16 páginas con 10 canciones infantiles de dominio público. Cada nota tiene su color (C=rojo, D=naranja, E=amarillo, F=verde, G=azul, A=morado) y número de dedo.",
+        "ja": "16ページのフルカラーPDFにパブリックドメインの童謡を10曲収録。すべての音符が虹色（ド＝赤、レ＝オレンジ、ミ＝黄、ファ＝緑、ソ＝青、ラ＝紫）で、指番号つきです。",
+        "zh": "16页全彩PDF，收录10首公版儿歌。每个音符都有彩虹配色（C=红、D=橙、E=黄、F=绿、G=蓝、A=紫）和手指编号。"
+      },
+      "alt": {
+        "en": "Rubipu Rainbow Piano for Kids Vol. 1 book cover — 10 easy songs with colour-coded notes",
+        "ko": "루비푸 무지개 피아노 유아 동요집 Vol. 1 표지 — 색깔 음표로 치는 쉬운 동요 10곡",
+        "es": "Portada de Rubipu Rainbow Piano for Kids Vol. 1 — 10 canciones fáciles con notas de colores",
+        "ja": "Rubipu Rainbow Piano for Kids Vol.1 表紙 — 色つき音符のやさしい童謡10曲",
+        "zh": "Rubipu 儿童彩虹钢琴 Vol.1 封面 — 10首彩色音符儿歌"
+      }
+    },
+    {
+      "id": "kids-workbook-vol1",
+      "gumroadId": "qlimtl",
+      "filters": ["kids"],
+      "free": false,
+      "price": 3.99,
+      "priceLabel": "$3.99",
+      "pages": 16,
+      "level": "Lv.1–5",
+      "title": "Rubipu Rainbow Piano Coloring & Tracing Workbook — Vol. 1",
+      "image": "assets/products/kids_workbook_vol1.jpg",
+      "url": "https://rubipu.gumroad.com/l/rainbow-piano-coloring-tracing-workbook-vol1",
+      "age": {
+        "en": "Ages 3–7",
+        "ko": "3–7세",
+        "es": "3–7 años",
+        "ja": "3–7歳",
+        "zh": "3–7岁"
+      },
+      "genre": {
+        "en": "Kids · Coloring & Tracing",
+        "ko": "유아 · 색칠 & 따라그리기",
+        "es": "Niños · Colorear y trazar",
+        "ja": "キッズ・ぬりえ＆なぞり書き",
+        "zh": "儿童 · 涂色与描摹"
+      },
+      "desc": {
+        "en": "16-page full-colour activity book: colour the rainbow keys, trace the notes and learn finger numbers 1–5. Pairs with Kids Vol. 1.",
+        "ko": "16쪽 풀컬러 활동북: 무지개 건반에 색칠하고, 음표를 따라 그리고, 손가락 번호 1–5를 배워요. 유아 동요집 Vol.1과 같은 무지개 코드를 씁니다.",
+        "es": "Cuaderno de actividades a todo color de 16 páginas: pinta las teclas del arcoíris, repasa las notas y aprende los dedos 1–5. Combina con Kids Vol. 1.",
+        "ja": "16ページのフルカラー知育ワーク。虹色の鍵盤を塗り、音符をなぞり、指番号1–5を学びます。キッズVol.1と同じ虹色コード対応。",
+        "zh": "16页全彩活动练习册：给彩虹琴键涂色、描摹音符、认识1–5手指编号，与儿童Vol.1使用同一套彩虹配色。"
+      },
+      "alt": {
+        "en": "Rubipu Rainbow Piano Coloring & Tracing Workbook Vol. 1 cover — rainbow keys",
+        "ko": "루비푸 무지개 피아노 색칠 & 따라그리기 워크북 Vol. 1 표지",
+        "es": "Portada de Rubipu Rainbow Piano Coloring & Tracing Workbook Vol. 1",
+        "ja": "Rubipu Rainbow Piano Coloring & Tracing Workbook Vol.1 表紙",
+        "zh": "Rubipu 彩虹钢琴涂色与描摹练习册 Vol.1 封面"
+      }
+    },
+    {
+      "id": "easy-piano-vol1",
+      "gumroadId": "oommvsi",
+      "filters": ["piano"],
+      "free": false,
+      "price": 4.99,
+      "priceLabel": "$4.99",
+      "pages": 20,
+      "level": "Lv.6–12",
+      "title": "Rubipu Easy Piano Starter Pack — Vol. 1",
+      "image": "assets/products/easy_piano_vol1.jpg",
+      "url": "https://rubipu.gumroad.com/l/easy-piano-starter-pack-vol1",
+      "age": {
+        "en": "Ages 5–105",
+        "ko": "5–105세",
+        "es": "5–105 años",
+        "ja": "5–105歳",
+        "zh": "5–105岁"
+      },
+      "genre": {
+        "en": "Easy Piano · Classic Melodies",
+        "ko": "이지 피아노 · 클래식 명곡",
+        "es": "Piano fácil · Melodías clásicas",
+        "ja": "やさしいピアノ・クラシック名曲",
+        "zh": "简单钢琴 · 经典旋律"
+      },
+      "desc": {
+        "en": "20-page printable book with 10 classic melodies — Twinkle, Ode to Joy, Jingle Bells, Amazing Grace and more. Big notes with letter names, finger numbers, chord boxes, a 3-step jazz bonus and a certificate.",
+        "ko": "20쪽 프린터블 악보집 · 클래식 명곡 10곡(반짝반짝 작은 별, 환희의 송가, 징글벨, 어메이징 그레이스 등). 큰 음표 안 음이름, 손가락 번호, 코드 박스, 3단계 재즈 보너스와 수료증까지.",
+        "es": "Libro imprimible de 20 páginas con 10 melodías clásicas: Twinkle, Himno a la Alegría, Jingle Bells, Amazing Grace y más. Notas grandes con nombres, números de dedos, cajas de acordes, bonus de jazz y certificado.",
+        "ja": "20ページの印刷用楽譜集。クラシックの名曲10曲（きらきら星、喜びの歌、ジングルベル、アメイジング・グレイスなど）を収録。大きな音符の中に音名、指番号、コードボックス、3ステップのジャズボーナス、修了証つき。",
+        "zh": "20页可打印曲集，收录10首经典旋律（小星星、欢乐颂、铃儿响叮当、奇异恩典等）。大号音符内标音名，配手指编号、和弦框、三步爵士进阶和结业证书。"
+      },
+      "alt": {
+        "en": "Rubipu Easy Piano Starter Pack Vol. 1 cover — 10 classic melodies, large notes",
+        "ko": "루비푸 이지 피아노 스타터 팩 Vol. 1 표지 — 클래식 명곡 10곡, 큰 음표",
+        "es": "Portada de Rubipu Easy Piano Starter Pack Vol. 1 — 10 melodías clásicas",
+        "ja": "Rubipu Easy Piano Starter Pack Vol.1 表紙 — クラシック名曲10曲",
+        "zh": "Rubipu 简单钢琴入门包 Vol.1 封面 — 10首经典旋律"
+      }
+    },
+    {
+      "id": "easy-piano-vol2",
+      "gumroadId": "ufzkpk",
+      "filters": ["piano"],
+      "free": false,
+      "price": 4.99,
+      "priceLabel": "$4.99",
+      "pages": 20,
+      "level": "Lv.10–16",
+      "title": "Rubipu Easy Piano Starter Pack — Vol. 2",
+      "image": "assets/products/easy_piano_vol2.jpg",
+      "url": "https://rubipu.gumroad.com/l/easy-piano-starter-pack-vol2",
+      "age": {
+        "en": "Ages 5–105",
+        "ko": "5–105세",
+        "es": "5–105 años",
+        "ja": "5–105歳",
+        "zh": "5–105岁"
+      },
+      "genre": {
+        "en": "Easy Piano · Classic Melodies",
+        "ko": "이지 피아노 · 클래식 명곡",
+        "es": "Piano fácil · Melodías clásicas",
+        "ja": "やさしいピアノ・クラシック名曲",
+        "zh": "简单钢琴 · 经典旋律"
+      },
+      "desc": {
+        "en": "20 pages, 10 brand-new melodies with no repeats from Vol. 1: Für Elise, Canon in D, Swan Lake, Silent Night, Auld Lang Syne and more — same friendly letter names, finger numbers and chord boxes.",
+        "ko": "20쪽, Vol.1과 겹치지 않는 새 10곡: 엘리제를 위하여, 캐논 변주곡, 백조의 호수, 고요한 밤, 석별의 정 등. 같은 구성의 음이름·손가락 번호·코드 박스와 재즈 보너스 수록.",
+        "es": "20 páginas con 10 melodías nuevas, sin repetir el Vol. 1: Para Elisa, Canon en Re, El lago de los cisnes, Noche de paz, Auld Lang Syne y más. Mismo sistema de nombres, dedos y acordes.",
+        "ja": "20ページ、Vol.1と重複しない新曲10曲（エリーゼのために、カノン、白鳥の湖、きよしこの夜、蛍の光など）。同じ音名・指番号・コードボックスのやさしい構成です。",
+        "zh": "20页，收录与Vol.1不重复的10首新曲：致爱丽丝、卡农、天鹅湖、平安夜、友谊地久天长等，沿用同样的音名、手指编号与和弦框。"
+      },
+      "alt": {
+        "en": "Rubipu Easy Piano Starter Pack Vol. 2 cover — 10 more classic melodies",
+        "ko": "루비푸 이지 피아노 스타터 팩 Vol. 2 표지 — 새로운 클래식 명곡 10곡",
+        "es": "Portada de Rubipu Easy Piano Starter Pack Vol. 2 — 10 melodías clásicas más",
+        "ja": "Rubipu Easy Piano Starter Pack Vol.2 表紙 — 新たなクラシック名曲10曲",
+        "zh": "Rubipu 简单钢琴入门包 Vol.2 封面 — 10首新经典旋律"
+      }
+    },
+    {
+      "id": "jazz-cheatsheet",
+      "gumroadId": "citij",
+      "filters": ["jazz"],
+      "free": false,
+      "price": 2.99,
+      "priceLabel": "$2.99",
+      "pages": 3,
+      "level": "Lv.22–32",
+      "title": "Jazz Piano Chord Voicings Cheat Sheet — II–V–I & 12 Keys",
+      "image": "assets/products/jazz_cheatsheet.jpg",
+      "url": "https://rubipu.gumroad.com/l/jazz-piano-chord-voicings-cheatsheet",
+      "age": {
+        "en": "Teens & Adults",
+        "ko": "청소년·성인",
+        "es": "Jóvenes y adultos",
+        "ja": "中高生・大人",
+        "zh": "青少年与成人"
+      },
+      "genre": {
+        "en": "Jazz & Chords · Cheat Sheet",
+        "ko": "재즈 & 코드 · 치트시트",
+        "es": "Jazz y acordes · Chuleta",
+        "ja": "ジャズ＆コード・チートシート",
+        "zh": "爵士与和弦 · 速查表"
+      },
+      "desc": {
+        "en": "3-page printable cheat sheet: 5 must-know chord types, II–V–I shell and rootless voicings on real staves, a 12-key table and bonus practice loops.",
+        "ko": "3쪽 프린터블 치트시트: 꼭 알아야 할 코드 5종, ii–V–I 셸·루트리스 보이싱(오선보), 12키 표와 보너스 연습 루프.",
+        "es": "Chuleta imprimible de 3 páginas: los 5 tipos de acordes imprescindibles, voces shell y sin fundamental del II–V–I en pentagramas reales, tabla de 12 tonalidades y bucles de práctica.",
+        "ja": "3ページの印刷用チートシート。必修コード5種類、II–V–Iのシェル＆ルートレスボイシング（五線譜）、12キー早見表、練習ループのボーナス付き。",
+        "zh": "3页可打印速查表：5种必会和弦类型、五线谱上的 II–V–I 壳式与无根音和弦排列、12个调一览表和 bonus 练习循环。"
+      },
+      "alt": {
+        "en": "Rubipu Jazz Piano Chord Voicings Cheat Sheet cover — II–V–I and 12 keys",
+        "ko": "루비푸 재즈 피아노 코드 보이싱 치트시트 표지 — II–V–I와 12키",
+        "es": "Portada de la chuleta de voces de acordes de jazz de Rubipu — II–V–I y 12 tonalidades",
+        "ja": "Rubipu ジャズピアノコードボイシング・チートシート表紙",
+        "zh": "Rubipu 爵士钢琴和弦排列速查表封面 — II–V–I 与12个调"
+      }
+    },
+    {
+      "id": "poster-12key",
+      "gumroadId": "xsxji",
+      "filters": ["posters"],
+      "free": false,
+      "price": 3.99,
+      "priceLabel": "$3.99",
+      "pages": 4,
+      "level": "Lv.8–25",
+      "title": "Rubipu 12-Key Visual Piano Poster & Chart Pack",
+      "image": "assets/products/poster_12key.jpg",
+      "url": "https://rubipu.gumroad.com/l/12-key-visual-piano-poster-pack",
+      "age": {
+        "en": "Ages 7–100",
+        "ko": "7–100세",
+        "es": "7–100 años",
+        "ja": "7–100歳",
+        "zh": "7–100岁"
+      },
+      "genre": {
+        "en": "Posters & Charts",
+        "ko": "포스터 & 차트",
+        "es": "Pósters y tablas",
+        "ja": "ポスター＆チャート",
+        "zh": "海报与图表"
+      },
+      "desc": {
+        "en": "4 printable US Letter posters: all 12 major scales, all 12 natural minor scales, all 12 major & minor triads, and a 12-key jazz II–V–I + circle of fifths chart.",
+        "ko": "4장 프린터블 US Letter 포스터: 12개 장조 스케일, 12개 자연 단음계, 12개 장·단조 트라이어드, 12키 재즈 II–V–I와 5도권 차트.",
+        "es": "4 pósters imprimibles tamaño carta: las 12 escalas mayores, las 12 menores naturales, las 12 tríadas mayores y menores y una tabla de II–V–I de jazz en 12 tonalidades con círculo de quintas.",
+        "ja": "印刷できるUSレター4枚のポスター。12キーのメジャースケール、12キーのナチュラルマイナースケール、12キーのメジャー＆マイナートライアド、12キーのジャズII–V–Iと五度圏チャート。",
+        "zh": "4张可打印 US Letter 海报：12个大调音阶、12个自然小调音阶、12个大/小三和弦，以及12调爵士 II–V–I 与五度圈图表。"
+      },
+      "alt": {
+        "en": "Rubipu 12-Key Visual Piano Poster Pack cover — four piano theory posters",
+        "ko": "루비푸 12키 비주얼 피아노 포스터 팩 표지 — 피아노 이론 포스터 4장",
+        "es": "Portada del pack de pósters visuales de piano de 12 tonalidades de Rubipu",
+        "ja": "Rubipu 12キービジュアルピアノポスター表紙",
+        "zh": "Rubipu 12调可视化钢琴海报包封面"
+      }
+    },
+    {
+      "id": "hangul-workbook",
+      "gumroadId": "fbism",
+      "filters": [],
+      "free": false,
+      "price": 7.99,
+      "priceLabel": "$7.99",
+      "pages": 110,
+      "level": {
+        "en": "All levels",
+        "ko": "전 연령",
+        "es": "Todos",
+        "ja": "全年齢",
+        "zh": "全年龄"
+      },
+      "title": "Learn Korean Hangul Writing Workbook — Full-Color Edition",
+      "image": "assets/products/hangul_workbook.jpg",
+      "url": "https://rubipu.gumroad.com/l/learn-korean-hangul-writing-workbook",
+      "age": {
+        "en": "Ages 0–100",
+        "ko": "전 연령",
+        "es": "Todas las edades",
+        "ja": "0–100歳",
+        "zh": "全年龄"
+      },
+      "genre": {
+        "en": "Bonus · Korean Alphabet",
+        "ko": "보너스 · 한국어 한글",
+        "es": "Extra · Alfabeto coreano",
+        "ja": "ボーナス・韓国語ハングル",
+        "zh": "附赠 · 韩语字母"
+      },
+      "desc": {
+        "en": "110-page full-colour workbook to learn reading and writing Korean Hangul: 40 letters, 80 words, 40 phrases and 6 quizzes — fun for every age.",
+        "ko": "110쪽 풀컬러 한글 쓰기 워크북: 40개 자모, 80개 단어, 40개 문장, 6개 퀴즈로 한글을 익혀요. 전 연령이 재미있게 볼 수 있어요.",
+        "es": "Cuaderno a todo color de 110 páginas para aprender a leer y escribir el alfabeto coreano Hangul: 40 letras, 80 palabras, 40 frases y 6 cuestionarios.",
+        "ja": "110ページのフルカラー韓国語ハングル書き取りワーク。40文字・80単語・40フレーズ・6クイズで、何歳からでも楽しく学べます。",
+        "zh": "110页全彩韩文书写练习册：40个字母、80个单词、40个句子和6个小测验，任何年龄都能轻松学会读写韩文。"
+      },
+      "alt": {
+        "en": "Rubipu Learn Korean Hangul Writing Workbook cover — full colour, 110 pages",
+        "ko": "루비푸 한글 쓰기 워크북 표지 — 풀컬러 110쪽",
+        "es": "Portada del cuaderno para aprender a escribir Hangul de Rubipu",
+        "ja": "Rubipu ハングル書き取りワークブック表紙",
+        "zh": "Rubipu 韩文书写练习册封面"
+      }
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rubipu — Easy Piano &amp; Sheet Music for Ages 0 to 100</title>
+  <meta name="description" content="Official Rubipu website. Printable easy piano sheet music, rainbow-note kids books, jazz chord cheat sheets and piano posters by Jinsu Kim · Rubipu. Free samples and instant PDF downloads on Gumroad.">
+  <meta name="theme-color" content="#FFF6E9">
+  <meta name="author" content="Jinsu Kim · Rubipu">
+
+  <!-- Open Graph / social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Rubipu">
+  <meta property="og:title" content="Rubipu — Easy Piano &amp; Sheet Music for Ages 0 to 100">
+  <meta property="og:description" content="Printable easy piano sheet music, rainbow-note kids books, jazz chord cheat sheets and piano posters by Jinsu Kim · Rubipu.">
+  <meta property="og:url" content="https://kjsev1022-max.github.io/rubipu/">
+  <meta property="og:image" content="https://kjsev1022-max.github.io/rubipu/assets/brand/rubipu_banner.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rubipu — Easy Piano &amp; Sheet Music for Ages 0 to 100">
+  <meta name="twitter:description" content="Printable easy piano sheet music, rainbow-note kids books and jazz chord cheat sheets by Jinsu Kim · Rubipu.">
+  <meta name="twitter:image" content="https://kjsev1022-max.github.io/rubipu/assets/brand/rubipu_banner.jpg">
+
+  <link rel="icon" type="image/png" href="assets/brand/favicon.png">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/Fredoka-VF.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/Nunito-VF.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="i18n.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Rubipu">
+        <img class="brand-logo" src="assets/brand/rubipu_avatar.png" alt="Rubipu" width="48" height="48">
+        <span class="brand-text">
+          <span class="brand-name">Rubipu</span>
+          <span class="brand-tag" data-i18n="brand.tagline">Easy Piano &amp; Sheet Music · Age 0 to 100</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main">
+        <a href="#shop" data-i18n="nav.products">Products</a>
+        <a href="#levels" data-i18n="nav.levels">Levels &amp; Ages</a>
+        <a href="#about" data-i18n="nav.about">About Rubipu</a>
+        <a href="#follow" data-i18n="nav.follow">Follow Us</a>
+      </nav>
+
+      <div class="lang-switch" id="langSwitch" role="group" aria-label="Choose language"></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero.badge">Official Rubipu website · 100% music</p>
+          <h1 data-i18n="hero.title">Music for every age, from 0 to 100.</h1>
+          <p class="lead" data-i18n="hero.lead">Printable easy piano sheet music, rainbow-note kids books, jazz chord cheat sheets and piano posters — made by Jinsu Kim · Rubipu. Instant PDF download on Gumroad.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#shop" data-i18n="hero.ctaShop">Browse all products</a>
+            <a class="btn btn-ghost" href="#shop" id="ctaFree" data-i18n="hero.ctaFree">Free samples ($0)</a>
+          </div>
+          <ul class="trust-row">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span data-i18n="hero.trust1">Instant PDF download</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span data-i18n="hero.trust2">Print at home · US Letter</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-art">
+          <figure class="hero-frame">
+            <img src="assets/brand/rubipu_banner.jpg" alt="Rubipu official banner — Easy Piano &amp; Sheet Music · Age 0 to 100" width="1920" height="1080" data-i18n-alt="hero.bannerAlt">
+          </figure>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="stats">
+          <div class="stat" data-stat="products">11 products</div>
+          <div class="stat" data-stat="free">4 free samples</div>
+          <div class="stat" data-i18n="stats.public">100% public-domain melodies</div>
+          <div class="stat" data-i18n="stats.instant">Instant download</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEVELS -->
+    <section id="levels" class="section levels">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker" data-i18n="levels.kicker">The Rubipu Level System</p>
+          <h2 data-i18n="levels.title">Find the right level for your age and stage.</h2>
+          <p class="section-lead" data-i18n="levels.lead">Every Rubipu book, sheet and poster carries an age, level and genre badge. Levels run from Lv.1 to Lv.50 — start anywhere and climb one step at a time.</p>
+        </div>
+
+        <div class="level-grid">
+          <article class="level-card level-kids">
+            <span class="level-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            </span>
+            <h3 class="level-name" data-i18n="levels.kids.title">Kids · Lv.1–5</h3>
+            <span class="level-age" data-i18n="levels.kids.badge">Ages 3–8</span>
+            <p data-i18n="levels.kids.desc">Rainbow colour-coded notes, finger numbers and familiar nursery songs. The gentlest first step onto the piano.</p>
+          </article>
+
+          <article class="level-card level-beginner">
+            <span class="level-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            </span>
+            <h3 class="level-name" data-i18n="levels.beginner.title">Easy Piano · Lv.6–16</h3>
+            <span class="level-age" data-i18n="levels.beginner.badge">Ages 5–105</span>
+            <p data-i18n="levels.beginner.desc">Big notes with letter names inside every notehead, left-hand chord boxes and classic melodies everyone recognises.</p>
+          </article>
+
+          <article class="level-card level-classics">
+            <span class="level-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            </span>
+            <h3 class="level-name" data-i18n="levels.classics.title">Two Hands · Lv.17–25</h3>
+            <span class="level-age" data-i18n="levels.classics.badge">Ages 8–100</span>
+            <p data-i18n="levels.classics.desc">Left-hand patterns, the sustain pedal, waltzes, arpeggios and ragtime — the step where playing starts to feel like music.</p>
+          </article>
+
+          <article class="level-card level-jazz">
+            <span class="level-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            </span>
+            <h3 class="level-name" data-i18n="levels.jazz.title">Jazz &amp; Chords · Lv.22–32</h3>
+            <span class="level-age" data-i18n="levels.jazz.badge">Teens &amp; Adults</span>
+            <p data-i18n="levels.jazz.desc">7th chords, II–V–I shell and rootless voicings, 12-key tables and practice loops for a grown-up jazz sound.</p>
+          </article>
+        </div>
+        <p class="levels-tip" data-i18n="levels.tip">Every product card below shows its own age · level · genre badges.</p>
+      </div>
+    </section>
+
+    <!-- CATALOG -->
+    <section id="shop" class="section catalog">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker" data-i18n="catalog.kicker">Shop the catalogue</p>
+          <h2 data-i18n="catalog.title">Every Rubipu PDF in one place.</h2>
+          <p class="section-lead" data-i18n="catalog.lead">Prices are in US dollars. Every button opens the official Rubipu store on Gumroad, where you check out securely and download your PDF instantly. Free items are $0 — just enter 0 at checkout.</p>
+        </div>
+
+        <div class="filters" id="filters" role="group" aria-label="Product filters">
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true"><span data-i18n="filter.all">All</span><span class="count" data-count="all"></span></button>
+          <button type="button" class="filter" data-filter="free" aria-pressed="false"><span data-i18n="filter.free">Free ($0)</span><span class="count" data-count="free"></span></button>
+          <button type="button" class="filter" data-filter="kids" aria-pressed="false"><span data-i18n="filter.kids">Kids (Lv.1–5)</span><span class="count" data-count="kids"></span></button>
+          <button type="button" class="filter" data-filter="piano" aria-pressed="false"><span data-i18n="filter.piano">Easy Piano</span><span class="count" data-count="piano"></span></button>
+          <button type="button" class="filter" data-filter="jazz" aria-pressed="false"><span data-i18n="filter.jazz">Jazz &amp; Chords</span><span class="count" data-count="jazz"></span></button>
+          <button type="button" class="filter" data-filter="posters" aria-pressed="false"><span data-i18n="filter.posters">Posters</span><span class="count" data-count="posters"></span></button>
+          <button type="button" class="filter" data-filter="guitar" aria-pressed="false"><span data-i18n="filter.guitar">Guitar &amp; Ukulele</span><span class="count" data-count="guitar"></span></button>
+        </div>
+
+        <p class="catalog-count" id="catalogCount" aria-live="polite"></p>
+        <div class="product-grid" id="productGrid"></div>
+        <p class="catalog-empty" id="catalogEmpty" data-i18n="catalog.empty" hidden>No products in this category yet — try another filter.</p>
+        <p class="catalog-note" data-i18n="catalog.note">Secure checkout on Gumroad · Instant digital delivery · Your PDF is stamped with your buyer information.</p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="container about-grid">
+        <div class="about-art">
+          <div class="about-circle">
+            <img src="assets/brand/rubipu_sticker.png" alt="" aria-hidden="true" width="480" height="607">
+          </div>
+        </div>
+        <div class="about-copy">
+          <p class="kicker" data-i18n="about.kicker">About Rubipu</p>
+          <h2 data-i18n="about.title">Meet Rubipu — the squishy orange rhino who loves music.</h2>
+          <p data-i18n="about.p1">Rubipu is a friendly orange rhino with round glasses and a teal bow tie. He believes anyone — from age 0 to 100 — can play music, one small step at a time.</p>
+          <p data-i18n="about.p2">Every melody in our books is in the public domain: nursery rhymes, folk songs and classical themes that belong to everyone. The arrangements, letter names, finger numbers, chord boxes and illustrations are original Rubipu work by Jinsu Kim.</p>
+          <p data-i18n="about.p3">PDFs are print-ready US Letter (8.5 × 11 in) and full colour — print at home, choose “fit to page” for other paper sizes, or read on a tablet. Each purchase is stamped with the buyer's information.</p>
+          <ul class="feature-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span data-i18n="about.f1">100% public-domain melodies &amp; original theory</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span data-i18n="about.f2">Print at home · US Letter · full colour</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span data-i18n="about.f3">Instant PDF download on Gumroad</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span data-i18n="about.f4">Ages 0–100 · Levels 1–50</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOLLOW -->
+    <section id="follow" class="section follow">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker" data-i18n="follow.kicker">Follow Rubipu</p>
+          <h2 data-i18n="follow.title">Free lessons, new releases and piano tips every week.</h2>
+          <p class="section-lead" data-i18n="follow.lead">Follow on your favourite platform — new sheet music, shorts and free samples come out regularly.</p>
+        </div>
+
+        <div class="social-grid">
+          <a class="social-card social-yt" href="https://www.youtube.com/@rubipu_official" target="_blank" rel="noopener">
+            <span class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M23 12s0-3.8-.5-5.6c-.3-1-1.1-1.8-2.1-2.1C18.6 3.8 12 3.8 12 3.8s-6.6 0-8.4.5c-1 .3-1.8 1.1-2.1 2.1C1 8.2 1 12 1 12s0 3.8.5 5.6c.3 1 1.1 1.8 2.1 2.1 1.8.5 8.4.5 8.4.5s6.6 0 8.4-.5c1-.3 1.8-1.1 2.1-2.1.5-1.8.5-5.6.5-5.6zM9.8 15.5v-7l6 3.5-6 3.5z"/></svg>
+            </span>
+            <span class="social-body">
+              <span class="social-name">YouTube</span>
+              <span class="social-handle">@rubipu_official</span>
+            </span>
+            <span class="social-visit"><span data-i18n="follow.visit">Visit</span> <span aria-hidden="true">→</span></span>
+          </a>
+
+          <a class="social-card social-tt" href="https://www.tiktok.com/@rubipu" target="_blank" rel="noopener">
+            <span class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M16.6 5.8c.9 1 2.2 1.6 3.6 1.6v3c-1.5 0-2.9-.5-4-1.3v6.2c0 3.2-2.6 5.7-5.8 5.7S4.6 18.5 4.6 15.3c0-3.1 2.5-5.6 5.6-5.7v3.1c-1.4.1-2.5 1.2-2.5 2.6 0 1.4 1.2 2.6 2.7 2.6s2.7-1.2 2.7-2.6V2.5h3c0 1.3.5 2.5 1.5 3.3z"/></svg>
+            </span>
+            <span class="social-body">
+              <span class="social-name">TikTok</span>
+              <span class="social-handle">@rubipu</span>
+            </span>
+            <span class="social-visit"><span data-i18n="follow.visit">Visit</span> <span aria-hidden="true">→</span></span>
+          </a>
+
+          <a class="social-card social-ig" href="https://www.instagram.com/rubipu.official/" target="_blank" rel="noopener">
+            <span class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" stroke="none"/></svg>
+            </span>
+            <span class="social-body">
+              <span class="social-name">Instagram</span>
+              <span class="social-handle">@rubipu.official</span>
+            </span>
+            <span class="social-visit"><span data-i18n="follow.visit">Visit</span> <span aria-hidden="true">→</span></span>
+          </a>
+
+          <a class="social-card social-pt" href="https://www.pinterest.com/rubipu_official/" target="_blank" rel="noopener">
+            <span class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.9-2.5.9 0 1.3.7 1.3 1.5 0 .9-.6 2.2-.9 3.5-.3 1.1.5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.9 0-2.6-1.8-4.4-4.4-4.4-3 0-4.8 2.2-4.8 4.6 0 .9.3 1.9.8 2.4.1.1.1.2.1.3l-.3 1.2c0 .2-.1.2-.3.1-1.2-.5-1.9-2.2-1.9-3.6 0-2.9 2.1-5.6 6.1-5.6 3.2 0 5.7 2.3 5.7 5.4 0 3.2-2 5.8-4.8 5.8-1 0-1.9-.5-2.2-1.1l-.6 2.3c-.2.9-.8 2-1.2 2.6A10 10 0 1 0 12 2z"/></svg>
+            </span>
+            <span class="social-body">
+              <span class="social-name">Pinterest</span>
+              <span class="social-handle">@rubipu_official</span>
+            </span>
+            <span class="social-visit"><span data-i18n="follow.visit">Visit</span> <span aria-hidden="true">→</span></span>
+          </a>
+
+          <a class="social-card social-gr" href="https://rubipu.gumroad.com" target="_blank" rel="noopener">
+            <span class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M6 7V6a6 6 0 1 1 12 0v1h2.2c.5 0 .8.4.8.8l-1 12.4a2 2 0 0 1-2 1.8H5a2 2 0 0 1-2-1.8L2 7.8c0-.4.3-.8.8-.8H6zm2 0h8V6a4 4 0 1 0-8 0v1z"/></svg>
+            </span>
+            <span class="social-body">
+              <span class="social-name">Gumroad</span>
+              <span class="social-handle">rubipu.gumroad.com</span>
+            </span>
+            <span class="social-visit"><span data-i18n="follow.visit">Visit</span> <span aria-hidden="true">→</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-block footer-brand">
+        <img src="assets/brand/rubipu_avatar.png" alt="Rubipu" width="44" height="44">
+        <span class="footer-note" data-i18n="footer.note">Rubipu — Easy Piano &amp; Sheet Music · Age 0 to 100</span>
+      </div>
+      <p class="footer-rights" data-i18n="footer.rights">© 2026 Rubipu · By Jinsu Kim. All melodies are public domain; arrangements, text and illustrations are original Rubipu work.</p>
+      <p class="footer-langs" data-i18n="footer.langs">Available in English · 한국어 · Español · 日本語 · 中文</p>
+      <a class="footer-top" href="#top" data-i18n="footer.top">Back to top</a>
+    </div>
+  </footer>
+
+</body>
+</html>
