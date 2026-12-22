@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "currency": "USD",
   "store": "https://rubipu.gumroad.com",
-  "note": "To add a new product, append one object to the products array below. filters can contain any of: free, kids, piano, jazz, posters, guitar.",
+  "note": "To add a new product, append one object to the products array below. filters can contain any of: free, kids, piano, jazz, posters, guitar, korean.",
   "products": [
     {
       "id": "free-twinkle",
@@ -335,6 +335,47 @@
       }
     },
     {
+      "id": "easy-piano-vol3",
+      "gumroadId": "ixaalb",
+      "filters": ["piano"],
+      "free": false,
+      "price": 4.99,
+      "priceLabel": "$4.99",
+      "pages": 20,
+      "level": "Lv.17–25",
+      "title": "Rubipu Easy Piano Starter Pack — Vol. 3",
+      "image": "assets/products/easy_piano_vol3.jpg",
+      "url": "https://rubipu.gumroad.com/l/easy-piano-starter-pack-vol3",
+      "age": {
+        "en": "Ages 8–100",
+        "ko": "8–100세",
+        "es": "8–100 años",
+        "ja": "8–100歳",
+        "zh": "8–100岁"
+      },
+      "genre": {
+        "en": "Easy Piano · Two Hands · Classics",
+        "ko": "이지 피아노 · 양손 · 클래식",
+        "es": "Piano fácil · Dos manos · Clásicos",
+        "ja": "やさしいピアノ・両手・クラシック",
+        "zh": "简单钢琴 · 双手 · 经典"
+      },
+      "desc": {
+        "en": "20-page book of 10 public-domain classics for two hands: Moonlight Sonata, The Blue Danube, Gymnopédie No. 1, In the Hall of the Mountain King, Danny Boy, Eine kleine Nachtmusik, Prelude in C, Largo, The Entertainer and Turkish March — with left-hand patterns, chord symbols, chord boxes and finger numbers.",
+        "ko": "20쪽 두 손 피아노 클래식 10곡: 월광 소나타, 아름답고 푸른 도나우, 짐노페디 1번, 산왕의 궁전에서, 대니 보이, 아이네 클라이네 나흐트무지크, 평균율 1권 서곡, 라르고(집으로), 엔터테이너, 터키 행진곡. 왼손 패턴, 코드 심벌, 건반 코드 박스, 손가락 번호 수록.",
+        "es": "Libro de 20 páginas con 10 clásicos de dominio público para dos manos: Claro de luna, El Danubio azul, Gymnopédie n.º 1, En la gruta del rey de la montaña, Danny Boy, Pequeña serenata nocturna, Preludio en do, Largo, El animador y Marcha turca — con patrones de mano izquierda, cifras de acordes, cajas de acordes y números de dedos.",
+        "ja": "20ページ・両手のためのパブリックドメイン名曲10曲：月光ソナタ、美しく青きドナウ、ジムノペディ第1番、山の魔王の宮殿にて、ダニー・ボーイ、アイネ・クライネ・ナハトムジーク、プレリュード ハ長調、ラルゴ、エンターテイナー、トルコ行進曲。左手パターン、コードネーム、鍵盤コード図、指番号つき。",
+        "zh": "20页双手演奏公版经典10首：月光奏鸣曲、蓝色多瑙河、吉诺佩蒂第1号、在山魔王的宫殿中、丹尼男孩、G大调弦乐小夜曲、C大调前奏曲、广板、演艺人、土耳其进行曲——附左手伴奏型、和弦标记、键盘和弦框和手指编号。"
+      },
+      "alt": {
+        "en": "Rubipu Easy Piano Starter Pack Vol. 3 cover — 10 classics for two hands, Lv.17–25",
+        "ko": "루비푸 이지 피아노 스타터 팩 Vol. 3 표지 — 두 손 클래식 10곡, Lv.17–25",
+        "es": "Portada de Rubipu Easy Piano Starter Pack Vol. 3 — 10 clásicos a dos manos",
+        "ja": "Rubipu Easy Piano Starter Pack Vol.3 表紙 — 両手のクラシック10曲",
+        "zh": "Rubipu 简单钢琴入门包 Vol.3 封面 — 10首双手经典名曲"
+      }
+    },
+    {
       "id": "jazz-cheatsheet",
       "gumroadId": "citij",
       "filters": ["jazz"],
@@ -419,7 +460,7 @@
     {
       "id": "hangul-workbook",
       "gumroadId": "fbism",
-      "filters": [],
+      "filters": ["korean"],
       "free": false,
       "price": 7.99,
       "priceLabel": "$7.99",
@@ -461,6 +502,88 @@
         "es": "Portada del cuaderno para aprender a escribir Hangul de Rubipu",
         "ja": "Rubipu ハングル書き取りワークブック表紙",
         "zh": "Rubipu 韩文书写练习册封面"
+      }
+    },
+    {
+      "id": "kids-rainbow-vol1-ko",
+      "gumroadId": "inopaj",
+      "filters": ["kids", "korean"],
+      "free": false,
+      "price": 3.99,
+      "priceLabel": "$3.99",
+      "pages": 16,
+      "level": "Lv.1–5",
+      "title": "루비푸 무지개 피아노 동요집 Vol. 1 — 한국어판 도레미 계이름",
+      "image": "assets/products/kids_rainbow_vol1_ko.jpg",
+      "url": "https://rubipu.gumroad.com/l/rubipu-rainbow-piano-kids-vol1-korean",
+      "age": {
+        "en": "Ages 3–8",
+        "ko": "3–8세",
+        "es": "3–8 años",
+        "ja": "3–8歳",
+        "zh": "3–8岁"
+      },
+      "genre": {
+        "en": "Korean Edition · Kids · Rainbow Piano",
+        "ko": "한국어판 · 유아 · 무지개 피아노",
+        "es": "Edición coreana · Niños · Piano arcoíris",
+        "ja": "韓国語版・キッズ・レインボーピアノ",
+        "zh": "韩语版 · 儿童 · 彩虹钢琴"
+      },
+      "desc": {
+        "en": "Korean edition: 16-page full-colour A4 PDF with 10 public-domain nursery songs, 7-colour rainbow notes and do-re-mi names (도 레 미 파 솔 라 시) printed large, plus finger numbers on every note.",
+        "ko": "한국어판 · 16쪽 풀컬러 A4 PDF에 퍼블릭 도메인 동요 10곡. 7색 무지개 음표와 도·레·미·파·솔·라·시 계이름을 크게 담고 모든 음표 위에 손가락 번호를 달았어요.",
+        "es": "Edición coreana: PDF a todo color de 16 páginas en A4 con 10 canciones infantiles de dominio público, notas de 7 colores del arcoíris y nombres do-re-mi (도 레 미 파 솔 라 시) en grande, con número de dedo en cada nota.",
+        "ja": "韓国語版：A4・16ページのフルカラーPDFにパブリックドメインの童謡10曲を収録。7色の虹色音符と大きなドレミ（도 레 미 파 솔 라 시）表記、すべての音符に指番号つき。",
+        "zh": "韩语版：16页全彩A4 PDF，收录10首公版儿歌。7色彩虹音符配大号do-re-mi（도 레 미 파 솔 라 시）音名，每个音符都有手指编号。"
+      },
+      "alt": {
+        "en": "Rubipu Rainbow Piano for Kids Vol. 1 Korean edition cover — 10 songs with do-re-mi names",
+        "ko": "루비푸 무지개 피아노 동요집 Vol. 1 한국어판 표지 — 도레미 계이름 동요 10곡",
+        "es": "Portada de Rubipu Rainbow Piano for Kids Vol. 1, edición coreana",
+        "ja": "Rubipu Rainbow Piano for Kids Vol.1 韓国語版 表紙",
+        "zh": "Rubipu 儿童彩虹钢琴 Vol.1 韩语版封面"
+      }
+    },
+    {
+      "id": "kids-workbook-vol1-ko",
+      "gumroadId": "qqzqd",
+      "filters": ["kids", "korean"],
+      "free": false,
+      "price": 3.99,
+      "priceLabel": "$3.99",
+      "pages": 16,
+      "level": "Lv.1–5",
+      "title": "루비푸 무지개 색칠·따라쓰기 워크북 Vol. 1 — 한국어판",
+      "image": "assets/products/kids_workbook_vol1_ko.jpg",
+      "url": "https://rubipu.gumroad.com/l/rubipu-rainbow-workbook-vol1-korean",
+      "age": {
+        "en": "Ages 3–7",
+        "ko": "3–7세",
+        "es": "3–7 años",
+        "ja": "3–7歳",
+        "zh": "3–7岁"
+      },
+      "genre": {
+        "en": "Korean Edition · Kids · Coloring & Tracing",
+        "ko": "한국어판 · 유아 · 색칠 & 따라쓰기",
+        "es": "Edición coreana · Niños · Colorear y trazar",
+        "ja": "韓国語版・キッズ・ぬりえ＆なぞり書き",
+        "zh": "韩语版 · 儿童 · 涂色与描摹"
+      },
+      "desc": {
+        "en": "Korean edition: 16-page A4 activity workbook with 11 activities — colour the rainbow keys, trace notes and finger numbers 1–5, mazes and quizzes, plus an answer key, star chart and certificate.",
+        "ko": "한국어판 · 16쪽 A4 활동 워크북: 무지개 건반 색칠, 음표와 손가락 번호 1~5 따라쓰기, 미로와 퀴즈 등 활동 11개와 정답, 별 차트, 수료증까지.",
+        "es": "Edición coreana: cuaderno de actividades A4 de 16 páginas con 11 actividades: colorea las teclas del arcoíris, repasa notas y números de dedos 1–5, laberintos y cuestionarios, con respuestas, tabla de estrellas y certificado.",
+        "ja": "韓国語版：A4・16ページの活動ワークブック。虹色の鍵盤ぬりえ、音符と指番号1〜5のなぞり書き、迷路やクイズなど活動11種に、解答・星シート・修了証つき。",
+        "zh": "韩语版：16页A4活动练习册，含涂彩虹琴键、描摹音符与1–5手指编号、迷宫和测验等11项活动，并附答案、星星表和结业证书。"
+      },
+      "alt": {
+        "en": "Rubipu Rainbow Piano Coloring & Tracing Workbook Vol. 1 Korean edition cover",
+        "ko": "루비푸 무지개 색칠·따라쓰기 워크북 Vol. 1 한국어판 표지",
+        "es": "Portada del cuaderno de colorear y trazar Rainbow Piano Vol. 1, edición coreana",
+        "ja": "Rubipu Rainbow Piano Coloring & Tracing Workbook Vol.1 韓国語版 表紙",
+        "zh": "Rubipu 彩虹钢琴涂色与描摹练习册 Vol.1 韩语版封面"
       }
     }
   ]

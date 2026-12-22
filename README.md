@@ -50,8 +50,8 @@ Edit **`products.json`** only. Each product is one object:
 }
 ```
 
-- `filters` may contain any of: `free`, `kids`, `piano`, `jazz`, `posters`, `guitar`.
-  A product without a matching filter (for example the Korean Hangul workbook) still appears under **All**.
+- `filters` may contain any of: `free`, `kids`, `piano`, `jazz`, `posters`, `guitar`, `korean`.
+  A product without a matching filter still appears under **All**.
 - `free: true` (or `price: 0`) shows the **FREE** ribbon, `$0` price and the "Free download" button.
 - `fit: "contain"` is optional — use it for 16:9 cover images so they are letterboxed on the cream card background instead of cropped.
 - `level` can be a plain string (same in all languages) or an object with the 5 language keys.
