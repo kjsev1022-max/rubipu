@@ -10,14 +10,14 @@ window.RUBIPU_LANGS = [
 window.RUBIPU_I18N = {
   en: {
     "meta.title": "Rubipu — Easy Piano & Sheet Music for Ages 0 to 100",
-    "meta.description": "Official Rubipu website. Printable easy piano sheet music, rainbow-note kids books, jazz chord cheat sheets and piano posters by Jinsu Kim · Rubipu. Free samples and instant PDF downloads on Gumroad.",
+    "meta.description": "In the age of AI, humans still learn. Official Rubipu website — printable easy piano sheet music, rainbow-note kids books, jazz chord cheat sheets and piano posters for ages 0 to 100, by Jinsu Kim · Rubipu. Free samples and instant PDF downloads on Gumroad.",
     "brand.tagline": "Easy Piano & Sheet Music · Age 0 to 100",
     "nav.products": "Products",
     "nav.levels": "Levels & Ages",
     "nav.about": "About Rubipu",
     "nav.follow": "Follow Us",
     "lang.aria": "Choose language",
-    "hero.badge": "Official Rubipu website · 100% music",
+    "hero.badge": "In the age of AI, humans still learn.",
     "hero.title": "Music for every age, from 0 to 100.",
     "hero.lead": "Printable easy piano sheet music, rainbow-note kids books, jazz chord cheat sheets and piano posters — made by Jinsu Kim · Rubipu. Instant PDF download on Gumroad.",
     "hero.ctaShop": "Browse all products",
@@ -80,19 +80,19 @@ window.RUBIPU_I18N = {
     "footer.rights": "© 2026 Rubipu · By Jinsu Kim. All melodies are public domain; arrangements, text and illustrations are original Rubipu work.",
     "footer.langs": "Available in English · 한국어 · Español · 日本語 · 中文",
     "footer.top": "Back to top",
-    "footer.note": "Rubipu — Easy Piano & Sheet Music · Age 0 to 100"
+    "footer.note": "Rubipu — In the age of AI, humans still learn. · Easy Piano & Sheet Music · Age 0 to 100"
   },
 
   ko: {
     "meta.title": "루비푸(Rubipu) — 0세부터 100세까지, 쉬운 피아노 악보 & 악기 교육",
-    "meta.description": "Rubipu 공식 홈페이지. 김진수(Jinsu Kim) · Rubipu가 만든 프린터블 이지 피아노 악보, 무지개 계이름 유아 교재, 재즈 코드 치트시트, 피아노 포스터. Gumroad에서 무료 샘플과 즉시 PDF 다운로드.",
+    "meta.description": "AI 시대에도 인간은 배워야 합니다. Rubipu 공식 홈페이지 — 0세부터 100세까지, 김진수(Jinsu Kim) · Rubipu가 만든 프린터블 이지 피아노 악보, 무지개 계이름 유아 교재, 재즈 코드 치트시트, 피아노 포스터. Gumroad에서 무료 샘플과 즉시 PDF 다운로드.",
     "brand.tagline": "쉬운 피아노 악보 & 악기 교육 · 0세부터 100세까지",
     "nav.products": "상품",
     "nav.levels": "레벨 & 연령",
     "nav.about": "루비푸 소개",
     "nav.follow": "공식 채널",
     "lang.aria": "언어 선택",
-    "hero.badge": "Rubipu 공식 홈페이지 · 100% 음악",
+    "hero.badge": "AI 시대에도 인간은 배워야 합니다.",
     "hero.title": "0세부터 100세까지, 누구나 치는 음악.",
     "hero.lead": "쉬운 피아노 악보집, 무지개 계이름 유아 교재, 재즈 코드 치트시트, 피아노 포스터까지 — 김진수(Jinsu Kim) · Rubipu가 직접 만든 프린터블 PDF. Gumroad에서 바로 다운로드하세요.",
     "hero.ctaShop": "전체 상품 보기",
@@ -155,19 +155,19 @@ window.RUBIPU_I18N = {
     "footer.rights": "© 2026 Rubipu · 김진수(Jinsu Kim). 모든 멜로디는 퍼블릭 도메인이며, 편곡·문구·일러스트는 Rubipu의 오리지널 작업입니다.",
     "footer.langs": "언어: English · 한국어 · Español · 日本語 · 中文",
     "footer.top": "맨 위로",
-    "footer.note": "루비푸(Rubipu) — 쉬운 피아노 악보 & 악기 교육 · 0세부터 100세까지"
+    "footer.note": "루비푸(Rubipu) — AI 시대에도 인간은 배워야 합니다. · 쉬운 피아노 악보 & 악기 교육 · 0세부터 100세까지"
   },
 
   es: {
     "meta.title": "Rubipu — Piano fácil y partituras para todas las edades, de 0 a 100",
-    "meta.description": "Sitio oficial de Rubipu. Partituras fáciles de piano para imprimir, libros infantiles con notas de colores, hojas de acordes de jazz y pósters de piano de Jinsu Kim · Rubipu. Muestras gratis y descarga inmediata del PDF en Gumroad.",
+    "meta.description": "En la era de la IA, los humanos siguen aprendiendo. Sitio oficial de Rubipu — partituras fáciles de piano para imprimir, libros infantiles con notas de colores, hojas de acordes de jazz y pósters de piano de Jinsu Kim · Rubipu, de 0 a 100 años. Muestras gratis y descarga inmediata del PDF en Gumroad.",
     "brand.tagline": "Piano fácil y partituras · De 0 a 100 años",
     "nav.products": "Productos",
     "nav.levels": "Niveles y edades",
     "nav.about": "Sobre Rubipu",
     "nav.follow": "Síguenos",
     "lang.aria": "Elegir idioma",
-    "hero.badge": "Sitio oficial de Rubipu · 100% música",
+    "hero.badge": "En la era de la IA, los humanos siguen aprendiendo.",
     "hero.title": "Música para todas las edades, de 0 a 100 años.",
     "hero.lead": "Partituras fáciles de piano para imprimir, libros infantiles con notas de colores, hojas de acordes de jazz y pósters de piano — hechos por Jinsu Kim · Rubipu. Descarga instantánea del PDF en Gumroad.",
     "hero.ctaShop": "Ver todos los productos",
@@ -230,19 +230,19 @@ window.RUBIPU_I18N = {
     "footer.rights": "© 2026 Rubipu · Por Jinsu Kim. Todas las melodías son de dominio público; los arreglos, textos e ilustraciones son trabajo original de Rubipu.",
     "footer.langs": "Disponible en English · 한국어 · Español · 日本語 · 中文",
     "footer.top": "Volver arriba",
-    "footer.note": "Rubipu — Piano fácil y partituras · De 0 a 100 años"
+    "footer.note": "Rubipu — En la era de la IA, los humanos siguen aprendiendo. · Piano fácil y partituras · De 0 a 100 años"
   },
 
   ja: {
     "meta.title": "Rubipu — 0歳から100歳までの、やさしいピアノ楽譜とシートミュージック",
-    "meta.description": "Rubipu公式サイト。Jinsu Kim · Rubipuが作った印刷用のやさしいピアノ楽譜、虹色の子ども用テキスト、ジャズコードのチートシート、ピアノポスター。Gumroadで無料サンプルとPDFの即時ダウンロード。",
+    "meta.description": "AI時代でも、人間は学び続けます。Rubipu公式サイト — 0歳から100歳まで、Jinsu Kim · Rubipuが作った印刷用のやさしいピアノ楽譜、虹色の子ども用テキスト、ジャズコードのチートシート、ピアノポスター。Gumroadで無料サンプルとPDFの即時ダウンロード。",
     "brand.tagline": "やさしいピアノ楽譜＆シートミュージック · 0歳から100歳まで",
     "nav.products": "商品",
     "nav.levels": "レベルと年齢",
     "nav.about": "Rubipuについて",
     "nav.follow": "フォロー",
     "lang.aria": "言語を選ぶ",
-    "hero.badge": "Rubipu公式サイト · 100%音楽",
+    "hero.badge": "AI時代でも、人間は学び続けます。",
     "hero.title": "0歳から100歳まで、だれでも楽しめる音楽。",
     "hero.lead": "やさしいピアノ楽譜集、虹色の子ども用テキスト、ジャズコードのチートシート、ピアノポスターまで — Jinsu Kim · Rubipuが作った印刷用PDF。Gumroadですぐダウンロード。",
     "hero.ctaShop": "商品をすべて見る",
@@ -305,19 +305,19 @@ window.RUBIPU_I18N = {
     "footer.rights": "© 2026 Rubipu · Jinsu Kim. すべてのメロディはパブリックドメインで、アレンジ・文章・イラストはRubipuのオリジナル作品です。",
     "footer.langs": "言語：English · 한국어 · Español · 日本語 · 中文",
     "footer.top": "ページトップへ",
-    "footer.note": "Rubipu — やさしいピアノ楽譜＆シートミュージック · 0歳から100歳まで"
+    "footer.note": "Rubipu — AI時代でも、人間は学び続けます。 · やさしいピアノ楽譜＆シートミュージック · 0歳から100歳まで"
   },
 
   zh: {
     "meta.title": "Rubipu — 从0岁到100岁，轻松学钢琴与乐谱",
-    "meta.description": "Rubipu 官方网站。由 Jinsu Kim · Rubipu 制作的可打印简单钢琴乐谱、彩虹音符儿童教材、爵士和弦速查表和钢琴海报。在 Gumroad 上免费领取样本并即时下载 PDF。",
+    "meta.description": "在AI时代，人类依然要学习。Rubipu 官方网站——从0岁到100岁，由 Jinsu Kim · Rubipu 制作的可打印简单钢琴乐谱、彩虹音符儿童教材、爵士和弦速查表和钢琴海报。在 Gumroad 上免费领取样本并即时下载 PDF。",
     "brand.tagline": "轻松钢琴与乐谱 · 0岁到100岁",
     "nav.products": "商品",
     "nav.levels": "级别与年龄",
     "nav.about": "关于 Rubipu",
     "nav.follow": "关注我们",
     "lang.aria": "选择语言",
-    "hero.badge": "Rubipu 官方网站 · 100% 音乐",
+    "hero.badge": "在AI时代，人类依然要学习。",
     "hero.title": "从0岁到100岁，人人都能玩的音乐。",
     "hero.lead": "可打印的简单钢琴乐谱、彩虹音符儿童教材、爵士和弦速查表和钢琴海报——全部由 Jinsu Kim · Rubipu 制作。在 Gumroad 上即时下载 PDF。",
     "hero.ctaShop": "浏览全部商品",
@@ -380,6 +380,6 @@ window.RUBIPU_I18N = {
     "footer.rights": "© 2026 Rubipu · 作者 Jinsu Kim。所有旋律均为公版作品；编曲、文字和插画为 Rubipu 原创作品。",
     "footer.langs": "语言：English · 한국어 · Español · 日本語 · 中文",
     "footer.top": "回到顶部",
-    "footer.note": "Rubipu — 轻松钢琴与乐谱 · 0岁到100岁"
+    "footer.note": "Rubipu — 在AI时代，人类依然要学习。 · 轻松钢琴与乐谱 · 0岁到100岁"
   }
 };
