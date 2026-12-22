@@ -5,9 +5,57 @@
   "note": "To add a new product, append one object to the products array below. filters can contain any of: free, kids, piano, jazz, posters, guitar, korean.",
   "products": [
     {
+      "id": "mega-bundle",
+      "gumroadId": "ubhqky",
+      "filters": [
+        "piano",
+        "kids",
+        "jazz"
+      ],
+      "free": false,
+      "price": 14.99,
+      "priceLabel": "$14.99",
+      "pages": 245,
+      "level": "Lv.1–32",
+      "title": "Rubipu Piano Mega Bundle — 14 PDFs · 245 Pages · 40 Songs",
+      "image": "assets/products/mega_bundle.jpg",
+      "url": "https://rubipu.gumroad.com/l/mega-bundle",
+      "age": {
+        "en": "Ages 3–100",
+        "ko": "3–100세",
+        "es": "3–100 años",
+        "ja": "3–100歳",
+        "zh": "3–100岁"
+      },
+      "genre": {
+        "en": "Mega Bundle · Piano",
+        "ko": "메가 번들 · 피아노",
+        "es": "Mega paquete · Piano",
+        "ja": "メガバンドル・ピアノ",
+        "zh": "超级合集 · 钢琴"
+      },
+      "desc": {
+        "en": "All 14 Rubipu PDFs in one bundle — 245 pages, 40 songs: Kids Rainbow Piano (English + Korean), Coloring & Tracing Workbook (English + Korean), Easy Piano Starter Packs Vol.1–3, Jazz Chord Voicings Cheat Sheet, 12-Key Poster Pack, bonus Hangul Workbook and 4 free samples. $45.90 value → $14.99.",
+        "ko": "루비푸 PDF 14종을 한 번에 — 245쪽·40곡: 유아 무지개 피아노 동요집(영어·한국어판), 색칠·따라쓰기 워크북(영어·한국어판), Easy Piano Starter Pack Vol.1~3, 재즈 코드 보이싱 치트시트, 12키 포스터 팩, 보너스 한글 워크북, 무료 샘플 4종. 단품 합계 $45.90 → $14.99.",
+        "es": "Los 14 PDF de Rubipu en un solo paquete — 245 páginas, 40 canciones: Rainbow Piano for Kids (inglés y coreano), Workbook (inglés y coreano), Easy Piano Starter Pack Vol.1–3, Jazz Chord Voicings Cheat Sheet, 12-Key Poster Pack, Hangul Workbook de regalo y 4 muestras gratis. Valor $45.90 → $14.99.",
+        "ja": "RubipuのPDF 14点をまとめたメガバンドル — 245ページ・40曲：キッズ・レインボーピアノ（英語版・韓国語版）、ぬりえ＆なぞり書きワークブック（英語版・韓国語版）、Easy Piano Starter Pack Vol.1〜3、ジャズ・コード・ヴォイシング早見表、12キーポスター、おまけのハングル練習帳、無料サンプル4点。単品合計$45.90 → $14.99。",
+        "zh": "Rubipu 14 份 PDF 一次打包 — 245页、40首：儿童彩虹钢琴（英文版与韩文版）、涂色描红练习册（英文版与韩文版）、Easy Piano 入门包 Vol.1–3、爵士和弦速查表、12调海报包、附赠韩文练习册及4份免费样本。单买 $45.90 → $14.99。"
+      },
+      "alt": {
+        "en": "Rubipu Piano Mega Bundle cover — 14 printable PDFs, 245 pages, 40 songs, $45.90 value for $14.99",
+        "ko": "루비푸 피아노 메가 번들 표지 — 인쇄용 PDF 14종, 245쪽, 40곡, $45.90 가치를 $14.99에",
+        "es": "Portada de Rubipu Piano Mega Bundle — 14 PDF imprimibles, 245 páginas, 40 canciones, valor $45.90 por $14.99",
+        "ja": "Rubipu Piano Mega Bundle 表紙 — 印刷用PDF 14点・245ページ・40曲、$45.90分が$14.99",
+        "zh": "Rubipu 钢琴超级合集封面 — 14份可打印 PDF、245页、40首曲目，$45.90 超值价 $14.99"
+      }
+    },
+    {
       "id": "free-twinkle",
       "gumroadId": "mosrw",
-      "filters": ["free", "kids"],
+      "filters": [
+        "free",
+        "kids"
+      ],
       "free": true,
       "fit": "contain",
       "price": 0,
@@ -49,7 +97,10 @@
     {
       "id": "free-jazz",
       "gumroadId": "doqtip",
-      "filters": ["free", "jazz"],
+      "filters": [
+        "free",
+        "jazz"
+      ],
       "free": true,
       "fit": "contain",
       "price": 0,
@@ -91,7 +142,10 @@
     {
       "id": "free-guitar",
       "gumroadId": "eosft",
-      "filters": ["free", "guitar"],
+      "filters": [
+        "free",
+        "guitar"
+      ],
       "free": true,
       "price": 0,
       "priceLabel": "$0",
@@ -132,7 +186,10 @@
     {
       "id": "free-ukulele",
       "gumroadId": "kgfwra",
-      "filters": ["free", "guitar"],
+      "filters": [
+        "free",
+        "guitar"
+      ],
       "free": true,
       "price": 0,
       "priceLabel": "$0",
@@ -173,7 +230,9 @@
     {
       "id": "kids-rainbow-vol1",
       "gumroadId": "xfaci",
-      "filters": ["kids"],
+      "filters": [
+        "kids"
+      ],
       "free": false,
       "price": 3.99,
       "priceLabel": "$3.99",
@@ -214,7 +273,9 @@
     {
       "id": "kids-workbook-vol1",
       "gumroadId": "qlimtl",
-      "filters": ["kids"],
+      "filters": [
+        "kids"
+      ],
       "free": false,
       "price": 3.99,
       "priceLabel": "$3.99",
@@ -255,7 +316,9 @@
     {
       "id": "easy-piano-vol1",
       "gumroadId": "oommvsi",
-      "filters": ["piano"],
+      "filters": [
+        "piano"
+      ],
       "free": false,
       "price": 4.99,
       "priceLabel": "$4.99",
@@ -296,7 +359,9 @@
     {
       "id": "easy-piano-vol2",
       "gumroadId": "ufzkpk",
-      "filters": ["piano"],
+      "filters": [
+        "piano"
+      ],
       "free": false,
       "price": 4.99,
       "priceLabel": "$4.99",
@@ -337,7 +402,9 @@
     {
       "id": "easy-piano-vol3",
       "gumroadId": "ixaalb",
-      "filters": ["piano"],
+      "filters": [
+        "piano"
+      ],
       "free": false,
       "price": 4.99,
       "priceLabel": "$4.99",
@@ -378,7 +445,9 @@
     {
       "id": "jazz-cheatsheet",
       "gumroadId": "citij",
-      "filters": ["jazz"],
+      "filters": [
+        "jazz"
+      ],
       "free": false,
       "price": 2.99,
       "priceLabel": "$2.99",
@@ -419,7 +488,9 @@
     {
       "id": "poster-12key",
       "gumroadId": "xsxji",
-      "filters": ["posters"],
+      "filters": [
+        "posters"
+      ],
       "free": false,
       "price": 3.99,
       "priceLabel": "$3.99",
@@ -460,7 +531,9 @@
     {
       "id": "hangul-workbook",
       "gumroadId": "fbism",
-      "filters": ["korean"],
+      "filters": [
+        "korean"
+      ],
       "free": false,
       "price": 7.99,
       "priceLabel": "$7.99",
@@ -507,7 +580,10 @@
     {
       "id": "kids-rainbow-vol1-ko",
       "gumroadId": "inopaj",
-      "filters": ["kids", "korean"],
+      "filters": [
+        "kids",
+        "korean"
+      ],
       "free": false,
       "price": 3.99,
       "priceLabel": "$3.99",
@@ -548,7 +624,10 @@
     {
       "id": "kids-workbook-vol1-ko",
       "gumroadId": "qqzqd",
-      "filters": ["kids", "korean"],
+      "filters": [
+        "kids",
+        "korean"
+      ],
       "free": false,
       "price": 3.99,
       "priceLabel": "$3.99",
