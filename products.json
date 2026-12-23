@@ -1,9 +1,52 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "currency": "USD",
   "store": "https://rubipu.gumroad.com",
   "note": "To add a new product, append one object to the products array below. filters can contain any of: free, kids, piano, jazz, posters, guitar, korean.",
   "products": [
+    {
+      "id": "kids-30songs-complete",
+      "gumroadId": "lceiqo",
+      "filters": [
+        "kids"
+      ],
+      "free": false,
+      "price": 9.99,
+      "priceLabel": "$9.99",
+      "pages": 38,
+      "level": "Lv.1–5",
+      "title": "Rubipu Rainbow Piano — 30 First Songs for Kids (Complete Edition)",
+      "image": "assets/products/kids_30songs_complete.jpg",
+      "url": "https://rubipu.gumroad.com/l/rubipu-rainbow-piano-30-songs",
+      "age": {
+        "en": "Ages 3–8",
+        "ko": "3–8세",
+        "es": "3–8 años",
+        "ja": "3–8歳",
+        "zh": "3–8岁"
+      },
+      "genre": {
+        "en": "Kids · Rainbow Piano · Complete Edition",
+        "ko": "유아 · 무지개 피아노 · 컴플리트 에디션",
+        "es": "Niños · Piano arcoíris · Edición completa",
+        "ja": "キッズ・レインボーピアノ・完全版",
+        "zh": "儿童 · 彩虹钢琴 · 完整版"
+      },
+      "desc": {
+        "en": "38-page full-colour A4 PDF with 30 public-domain songs in 5 levels (6 songs each) — Vol. 1's 10 songs plus 20 new ones. Every note is colour-coded (C=red, D=orange, E=yellow, F=green, G=blue, A=purple, B=teal) with the letter name inside and finger numbers on every note, plus rhythm hints, a 90-star chart and a certificate.",
+        "ko": "38쪽 풀컬러 A4 PDF에 퍼블릭 도메인 동요 30곡을 Lv.1~5, 단계별 6곡씩 담았어요(Vol.1의 10곡 + 새 20곡). 모든 음표를 무지개 7색(C=빨강, D=주황, E=노랑, F=초록, G=파랑, A=보라, B=청록)으로 구분하고 음표 안에 음이름, 위에 손가락 번호를 달았어요. 리듬 힌트, 90개 별 차트, 수료증 수록.",
+        "es": "PDF a todo color de 38 páginas en A4 con 30 canciones de dominio público en 5 niveles (6 canciones por nivel): las 10 del Vol. 1 más 20 nuevas. Cada nota tiene su color (C=rojo, D=naranja, E=amarillo, F=verde, G=azul, A=morado, B=verde azulado), el nombre dentro y el número de dedo encima, con pistas de ritmo, tabla de 90 estrellas y certificado.",
+        "ja": "A4・38ページのフルカラーPDFに、パブリックドメインの30曲を5レベル（各6曲）で収録（Vol.1の10曲＋新曲20曲）。すべての音符を7色の虹色（ド＝赤、レ＝オレンジ、ミ＝黄、ファ＝緑、ソ＝青、ラ＝紫、シ＝青緑）で色分けし、音符の中に音名、上に指番号を表示。リズムヒント、90個の星チャート、修了証つき。",
+        "zh": "38页全彩A4 PDF，收录30首公版儿歌，分5个级别（每级6首）——Vol.1的10首加20首新曲。每个音符都有7色彩虹配色（C=红、D=橙、E=黄、F=绿、G=蓝、A=紫、B=青绿），音符内标音名，上方标手指编号，并附节奏提示、90颗星表和结业证书。"
+      },
+      "alt": {
+        "en": "Rubipu Rainbow Piano — 30 First Songs for Kids (Complete Edition) cover — 38-page A4 PDF, 30 songs, $9.99",
+        "ko": "루비푸 무지개 피아노 — 30곡 컴플리트 에디션 표지 — 38쪽 A4 PDF, 30곡, $9.99",
+        "es": "Portada de Rubipu Rainbow Piano — 30 First Songs for Kids (Complete Edition) — PDF A4 de 38 páginas, 30 canciones, $9.99",
+        "ja": "Rubipu Rainbow Piano — 30 First Songs for Kids (Complete Edition) 表紙 — A4・38ページPDF、30曲、$9.99",
+        "zh": "Rubipu 儿童彩虹钢琴 — 30首初学曲目（完整版）封面 — 38页 A4 PDF，30首曲目，$9.99"
+      }
+    },
     {
       "id": "mega-bundle",
       "gumroadId": "ubhqky",
