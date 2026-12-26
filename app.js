@@ -226,7 +226,7 @@
       var genre = localized(p.genre, lang);
       var alt = localized(p.alt, lang) || p.title;
       var pagesText = p.pages === 1 ? t("card.pageOne") : t("card.pages", { n: p.pages });
-      var priceText = isFree ? "$0" : (p.priceLabel || ("$" + Number(p.price).toFixed(2)));
+      var priceText = p.priceLabel || (isFree ? "$0" : ("$" + Number(p.price).toFixed(2)));
       var btnText = isFree ? t("card.download") : t("card.buy");
       var visible = matches(p, state.filter);
       if (visible) visibleCount++;

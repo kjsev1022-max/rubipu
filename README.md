@@ -50,7 +50,7 @@ Edit **`products.json`** only. Each product is one object:
 }
 ```
 
-- `filters` may contain any of: `free`, `kids`, `piano`, `jazz`, `posters`, `guitar`, `korean`.
+- `filters` may contain any of: `free`, `kids`, `piano`, `jazz`, `posters`, `guitar`, `korean`, `daily`.
   A product without a matching filter still appears under **All**.
 - `free: true` (or `price: 0`) shows the **FREE** ribbon, `$0` price and the "Free download" button.
 - `fit: "contain"` is optional — use it for 16:9 cover images so they are letterboxed on the cream card background instead of cropped.

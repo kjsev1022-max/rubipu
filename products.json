@@ -1,9 +1,98 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-26",
   "currency": "USD",
   "store": "https://rubipu.gumroad.com",
-  "note": "To add a new product, append one object to the products array below. filters can contain any of: free, kids, piano, jazz, posters, guitar, korean.",
+  "note": "To add a new product, append one object to the products array below. filters can contain any of: free, kids, piano, jazz, posters, guitar, korean, daily.",
   "products": [
+    {
+      "id": "daily-talking-free-starter",
+      "gumroadId": "fulbx",
+      "filters": [
+        "free",
+        "daily"
+      ],
+      "free": true,
+      "fit": "contain",
+      "price": 0,
+      "priceLabel": "$0+",
+      "pages": 7,
+      "level": "15 Phrases",
+      "title": "Rubipu Daily Talking — Free Starter (15 Home Phrases)",
+      "image": "assets/products/daily_talking_free_starter.jpg",
+      "url": "https://rubipu.gumroad.com/l/rubipu-daily-talking-free-starter",
+      "age": {
+        "en": "Parents & Kids",
+        "ko": "부모 & 아이",
+        "es": "Padres e hijos",
+        "ja": "親子向け",
+        "zh": "亲子共读"
+      },
+      "genre": {
+        "en": "English · Home Phrases · Free Starter",
+        "ko": "엄마표영어 · 생활 영어 · 무료 스타터",
+        "es": "Inglés · Frases del hogar · Muestra gratis",
+        "ja": "英語・おうち英語・無料スターター",
+        "zh": "英语 · 家庭口语 · 免费体验版"
+      },
+      "desc": {
+        "en": "FREE 7-page A4 full-colour PDF — 15 must-know home phrases for parents & kids (morning · tidy-up · dinner · bedtime), a fridge poster, 5 phrasal verbs with Korean pronunciation, a speak-along checklist and a peek at the full 50-phrase book. Comment \"샘플\" on Instagram @rubipu_dailytalking or YouTube @rubipu_daily and we'll send you the next phrase too.",
+        "ko": "무료 A4 7쪽 풀컬러 PDF — 부모와 아이가 집에서 매일 쓰는 필수 15문장(아침 · 정리 · 저녁 · 잠자리)을 냉장고 포스터, 구동사 5선과 한글 발음, 따라 말하기 체크리스트, 완본 50문장 미리 보기로 담았어요. 인스타그램 @rubipu_dailytalking 또는 유튜브 @rubipu_daily에서 댓글에 \"샘플\"을 남겨 주시면 다음 표현도 보내 드려요.",
+        "es": "PDF gratuito a todo color de 7 páginas en A4: 15 frases esenciales en casa para padres e hijos (mañana · orden · cena · hora de dormir), póster para el frigorífico, 5 phrasal verbs con pronunciación en coreano, lista de repetición y avance del libro completo de 50 frases. Comenta «샘플» en Instagram @rubipu_dailytalking o YouTube @rubipu_daily y te enviamos la siguiente frase.",
+        "ja": "無料・A4フルカラー7ページPDF。おうちで毎日使う親子の英語フレーズ15選（朝・片づけ・夕食・寝る前）を、冷蔵庫ポスター、韓国語の発音つき句動詞5選、音読チェックリスト、全50フレーズ本の予告とともに収録。Instagram @rubipu_dailytalking か YouTube @rubipu_daily のコメントに「샘플」と書くと、次のフレーズもお届けします。",
+        "zh": "免费 7 页 A4 全彩 PDF——亲子家庭必备 15 句（早晨 · 整理 · 晚餐 · 睡前），附冰箱海报、带韩语发音的 5 个短语动词、跟读清单及 50 句完整版预览。在 Instagram @rubipu_dailytalking 或 YouTube @rubipu_daily 评论「샘플」，我们还会送上下一句。"
+      },
+      "alt": {
+        "en": "Rubipu Daily Talking — Free Starter (15 Home Phrases) cover — free 7-page A4 PDF for parents & kids, $0",
+        "ko": "루비푸 데일리 토킹 — 무료 스타터 (15문장) 표지 — 부모와 아이를 위한 무료 A4 7쪽 PDF, $0",
+        "es": "Portada de Rubipu Daily Talking — Free Starter (15 Home Phrases) — PDF A4 gratuito de 7 páginas para padres e hijos, $0",
+        "ja": "Rubipu Daily Talking — Free Starter (15 Home Phrases) 表紙 — 親子向け無料A4・7ページPDF、$0",
+        "zh": "Rubipu Daily Talking — 免费体验版（15 句家庭口语）封面 — 亲子免费 7 页 A4 PDF，$0"
+      }
+    },
+    {
+      "id": "daily-talking-50-home-phrases",
+      "gumroadId": "fkmzgc",
+      "filters": [
+        "daily"
+      ],
+      "free": false,
+      "fit": "contain",
+      "price": 4.99,
+      "priceLabel": "$4.99",
+      "pages": 34,
+      "level": "50 Phrases",
+      "title": "Rubipu Daily Talking — 50 Home Phrases (Complete Edition)",
+      "image": "assets/products/daily_talking_complete.jpg",
+      "url": "https://rubipu.gumroad.com/l/rubipu-daily-talking-50-home-phrases",
+      "age": {
+        "en": "Parents & Kids",
+        "ko": "부모 & 아이",
+        "es": "Padres e hijos",
+        "ja": "親子向け",
+        "zh": "亲子共读"
+      },
+      "genre": {
+        "en": "English · Home Phrases · Complete Edition",
+        "ko": "엄마표영어 · 생활 영어 · 완본",
+        "es": "Inglés · Frases del hogar · Edición completa",
+        "ja": "英語・おうち英語・完全版",
+        "zh": "英语 · 家庭口语 · 完整版"
+      },
+      "desc": {
+        "en": "34-page A4 full-colour PDF — 50 everyday home phrases for parents & kids in 6 chapters (wake up, meals, tidy up, going out, bath & brush teeth, bedtime). Every phrase card gives the Korean situation, key English sentence, Korean pronunciation, the kid's reply and a phrasal-verb tip, plus 3 checkboxes. Includes the 20 core phrasal verbs, 4 bonus mini dialogues, 2 printable posters, a 30-day tracker and a 5-minutes-a-day guide.",
+        "ko": "A4 34쪽 풀컬러 PDF — 부모와 아이가 집에서 매일 마주치는 50문장을 6개 챕터(아침 기상 · 식사 · 정리 정돈 · 외출과 귀가 · 씻기와 양치 · 잠자리)로 담았어요. 문장 카드마다 상황 한국어 · 핵심 영어 문장 · 한글 발음 · 아이 대답 · 구동사 팁 · 체크박스 3회가 들어 있고, 핵심 구동사 20선, 보너스 미니 대화 4편, 벽보 2종, 30일 트래커, 하루 5분 사용법을 수록했어요.",
+        "es": "PDF a todo color de 34 páginas en A4: 50 frases cotidianas en casa para padres e hijos en 6 capítulos (despertar, comidas, orden, salir y volver, baño y dientes, hora de dormir). Cada tarjeta trae la situación en coreano, la frase clave en inglés, la pronunciación, la respuesta del niño, un consejo de phrasal verb y 3 casillas. Incluye 20 phrasal verbs, 4 mini diálogos, 2 pósters, un tracker de 30 días y una guía de 5 minutos al día.",
+        "ja": "A4フルカラー34ページPDF。おうちで毎日使う親子の英語フレーズ50選を6チャプター（起床・食事・片づけ・お出かけと帰宅・入浴と歯みがき・寝る前）で収録。各フレーズカードには状況の韓国語、キー英文、韓国語の発音、子どもの返事、句動詞のヒント、3回チェック欄つき。句動詞20選、ボーナスミニ会話4本、ポスター2種、30日トラッカー、1日5分の使い方ガイドも収録。",
+        "zh": "34 页 A4 全彩 PDF——50 句亲子家庭英语，分 6 章（起床、吃饭、整理、出门与回家、洗澡刷牙、睡前）。每张句型卡含韩文情境、英文核心句、韩语发音、孩子回应、短语动词提示和 3 次打卡框，并附 20 个核心短语动词、4 段迷你对话、2 张可打印海报、30 天打卡表与每日 5 分钟用法指南。"
+      },
+      "alt": {
+        "en": "Rubipu Daily Talking — 50 Home Phrases (Complete Edition) cover — 34-page A4 PDF for parents & kids, $4.99",
+        "ko": "루비푸 데일리 토킹 — 50문장 완본 표지 — 부모와 아이를 위한 34쪽 A4 PDF, $4.99",
+        "es": "Portada de Rubipu Daily Talking — 50 Home Phrases (Complete Edition) — PDF A4 de 34 páginas para padres e hijos, $4.99",
+        "ja": "Rubipu Daily Talking — 50 Home Phrases (Complete Edition) 表紙 — 親子向けA4・34ページPDF、$4.99",
+        "zh": "Rubipu Daily Talking — 50 句家庭口语（完整版）封面 — 亲子 34 页 A4 PDF，$4.99"
+      }
+    },
     {
       "id": "kids-30songs-complete",
       "gumroadId": "lceiqo",
